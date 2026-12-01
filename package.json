@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+  "test": "echo \"Error: no test specified\" && exit 1",
     "start": "webpack serve --mode development",
     "build": "webpack --mode production"
   },
@@ -20,7 +21,6 @@
     "webpack": "^5.x.x",
     "webpack-cli": "^6.x.x",
     "webpack-dev-server": "^5.x.x",
-    "build": "webpack --mode production"
   }
 }
 
