@@ -23,6 +23,6 @@ module.exports = {
       { test: /\.css$/, use: ['style-loader', 'css-loader'] },
     ],
   },
-  plugins: [new HtmlWebpackPlugin({ template: 'src/index.html' })],
+  plugins: [new HtmlWebpackPlugin({ template: './index.html' })],
   devServer: { static: './dist', port: 3002, host: '127.0.0.1', open: true },
 };
