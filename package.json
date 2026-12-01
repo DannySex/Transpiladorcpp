@@ -20,7 +20,7 @@
     "webpack": "^5.x.x",
     "webpack-cli": "^6.x.x",
     "webpack-dev-server": "^5.x.x",
-    "build": "webpack --mode
+    "build": "webpack --mode production"
   }
 }
 
