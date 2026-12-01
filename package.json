@@ -20,7 +20,7 @@
     "style-loader": "^4.x.x",
     "webpack": "^5.x.x",
     "webpack-cli": "^6.x.x",
-    "webpack-dev-server": "^5.x.x",
+    "webpack-dev-server": "^5.x.x"
   }
 }
 
